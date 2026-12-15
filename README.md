@@ -13,6 +13,10 @@ For Windows 10 and 11. Then follow [How to use](#how-to-use). All versions: [Rel
 Based on [InstallWindowsWithoutUSB](https://github.com/kintaro00/InstallWindowsWithoutUSB) by kintaro00
 and its contributors. This version is a rewrite; the original commit history is kept.
 
+![The tool analyzing the drives of an example PC and recommending which one to shrink](docs/screenshots/analysis.png)
+
+*The drive analysis on an example PC. More in [Screenshots](#screenshots).*
+
 ___
 
 ## What the tool does
@@ -94,6 +98,22 @@ Add `-IsoPath "C:\path\to\Windows.iso"` to skip the question which ISO to use.
 A dry run changes no partitions or boot entries. It only writes its log (`InstallWindows.log`
 next to the tool), and to list the ISO's editions it mounts the ISO read-only, or extracts it
 into a new folder in `%TEMP%` that it deletes at the end.
+
+___
+
+## Screenshots
+
+These show the tool on an example PC: its drives, labels, sizes and ISO are made up.
+
+**[1] Set up dual boot**, continuing from the analysis at the top: Enter picks the recommended E:
+and the suggested 250 GB, then typing `YES` confirms the shrink.
+
+![Choosing the drive and the size of the Dual Boot partition, the summary, and typing YES to confirm](docs/screenshots/setup.png)
+
+**[2] Install an ISO onto an existing partition**, here the `Dual Boot` partition (G:) made with [1]:
+the edition, the partition and the final summary.
+
+![Installing an ISO: choosing the edition and the Dual Boot partition, Fast Startup, and the final summary](docs/screenshots/install.png)
 
 ___
 
@@ -186,13 +206,14 @@ ___
 | `7-Zip-License.txt` | 7-Zip's license, unchanged from the official 7-Zip 26.06 package. |
 | `LICENSE` | The MIT License for this project's own files (see [License](#license)). |
 | `tests\` | Unit tests for the recommendation, partition math and target checks (Pester 3.4, built into Windows, or 4.x). From the tool's folder: `powershell -NoProfile -ExecutionPolicy Bypass -Command "Import-Module Pester -MaximumVersion 4.99.99; Invoke-Pester .\tests"` |
+| `docs\screenshots\` | The screenshots in this README. |
 
 ___
 
 ## License
 
-The files of this version - `InstallWindows.ps1`, `Install Windows.bat`, the tests and this
-README - are released under the [MIT License](LICENSE).
+The files of this version - `InstallWindows.ps1`, `Install Windows.bat`, the tests, this README
+and its screenshots - are released under the [MIT License](LICENSE).
 
 That license does not cover:
 

@@ -4,5 +4,6 @@
 *.ps1 text eol=crlf
 *.exe binary
 *.dll binary
+*.png binary
 # 7-Zip's license, kept exactly as in the official package.
 7-Zip-License.txt -text
