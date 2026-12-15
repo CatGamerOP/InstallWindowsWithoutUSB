@@ -1586,8 +1586,12 @@ function Find-InstallImage($Source) {
 
 function Expand-IsoWith7Zip($Source) {
     $sevenZip = Join-Path $Script:ScriptDir '7z.exe'
-    if (-not (Test-Path -LiteralPath $sevenZip)) {
-        throw '7z.exe was not found next to this tool. Download the whole repository as a .zip and try again.'
+    # 7z.exe has no formats of its own: without its 7z.dll it would quietly use the 7z.dll of an
+    # installed 7-Zip (any version), so both must be here.
+    foreach ($file in @($sevenZip, (Join-Path $Script:ScriptDir '7z.dll'))) {
+        if (-not (Test-Path -LiteralPath $file)) {
+            throw ('{0} was not found next to this tool. Download the whole repository as a .zip and try again.' -f (Split-Path -Leaf $file))
+        }
     }
     if ((Get-HostArchitecture) -eq 'x86') {
         throw 'The included 7-Zip (7z.exe) is 64-bit and can''t run on 32-bit Windows.'

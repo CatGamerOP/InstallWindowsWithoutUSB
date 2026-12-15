@@ -238,6 +238,15 @@ Describe 'Expand-IsoWith7Zip on 32-bit Windows' {
     }
 }
 
+Describe 'Expand-IsoWith7Zip needs its own 7z.dll' {
+    It 'refuses to run 7z.exe without the 7z.dll next to it' {
+        Mock Test-Path { $LiteralPath -notlike '*7z.dll' }
+        Mock Get-Item { throw 'must not get this far' }
+        { Expand-IsoWith7Zip ([pscustomobject]@{ IsoPath = 'X:\test.iso'; TempDir = $null; Root = $null }) } | Should Throw '7z.dll was not found'
+        Assert-MockCalled Get-Item -Times 0 -Exactly -Scope It
+    }
+}
+
 Describe 'Get-CdRomLetterOf' {
     It 'ignores a device path that is not a CD-ROM' { Get-CdRomLetterOf '\\.\PhysicalDrive1' | Should BeNullOrEmpty }
     It 'ignores an empty device path' { Get-CdRomLetterOf '' | Should BeNullOrEmpty }

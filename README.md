@@ -177,5 +177,6 @@ ___
 |---|---|
 | `Install Windows.bat` | Double-click this. Starts the tool with administrator rights. |
 | `InstallWindows.ps1` | The tool itself (Windows PowerShell 5.1, built into Windows 10/11). |
-| `7z.exe`, `7z.dll` | 7-Zip 19.00 (x64) by Igor Pavlov, the fallback for ISOs that Windows can't mount. 7-Zip is free software under the GNU LGPL (some parts under the BSD 3-clause license, with the unRAR restriction); its source code and full license are at [7-zip.org](https://www.7-zip.org/). |
+| `7z.exe`, `7z.dll` | 7-Zip 26.06 (x64) by Igor Pavlov, the fallback for ISOs that Windows can't mount. 7-Zip is free software under the GNU LGPL (some parts under the BSD 3-clause or 2-clause license, some with the unRAR restriction); see `7-Zip-License.txt`. Source code: [7-zip.org](https://www.7-zip.org/). |
+| `7-Zip-License.txt` | 7-Zip's license, unchanged from the official 7-Zip 26.06 package. |
 | `tests\` | Unit tests for the recommendation, partition math and target checks (Pester 3.4, built into Windows, or 4.x). From the tool's folder: `powershell -NoProfile -ExecutionPolicy Bypass -Command "Import-Module Pester -MaximumVersion 4.99.99; Invoke-Pester .\tests"` |
