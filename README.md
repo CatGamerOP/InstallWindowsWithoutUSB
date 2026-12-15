@@ -179,4 +179,18 @@ ___
 | `InstallWindows.ps1` | The tool itself (Windows PowerShell 5.1, built into Windows 10/11). |
 | `7z.exe`, `7z.dll` | 7-Zip 26.06 (x64) by Igor Pavlov, the fallback for ISOs that Windows can't mount. 7-Zip is free software under the GNU LGPL (some parts under the BSD 3-clause or 2-clause license, some with the unRAR restriction); see `7-Zip-License.txt`. Source code: [7-zip.org](https://www.7-zip.org/). |
 | `7-Zip-License.txt` | 7-Zip's license, unchanged from the official 7-Zip 26.06 package. |
+| `LICENSE` | The MIT License for this project's own files (see [License](#license)). |
 | `tests\` | Unit tests for the recommendation, partition math and target checks (Pester 3.4, built into Windows, or 4.x). From the tool's folder: `powershell -NoProfile -ExecutionPolicy Bypass -Command "Import-Module Pester -MaximumVersion 4.99.99; Invoke-Pester .\tests"` |
+
+___
+
+## License
+
+The files of this version - `InstallWindows.ps1`, `Install Windows.bat`, the tests and this
+README - are released under the [MIT License](LICENSE).
+
+That license does not cover:
+
+- `7z.exe` and `7z.dll`: they are 7-Zip, under its own license (`7-Zip-License.txt`).
+- The original project, [kintaro00/InstallWindowsWithoutUSB](https://github.com/kintaro00/InstallWindowsWithoutUSB),
+  whose commit history is included here. It was published without a license.
