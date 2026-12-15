@@ -6,6 +6,10 @@ running now. No USB stick, no boot-menu keys, no Disk Management.
 Your current Windows keeps working and stays in the boot menu, so this is a safe way to try a
 new Windows (or a custom ISO) next to the one you have.
 
+[![Download v1.0.0 (.zip)](https://img.shields.io/badge/Download-v1.0.0%20%28.zip%29-2ea44f?style=for-the-badge)](https://github.com/CatGamerOP/InstallWindowsWithoutUSB/releases/download/v1.0.0/InstallWindowsWithoutUSB-v1.0.0.zip)
+
+For Windows 10 and 11. Then follow [How to use](#how-to-use). All versions: [Releases](https://github.com/CatGamerOP/InstallWindowsWithoutUSB/releases).
+
 Based on [InstallWindowsWithoutUSB](https://github.com/kintaro00/InstallWindowsWithoutUSB) by kintaro00
 and its contributors. This version is a rewrite; the original commit history is kept.
 
@@ -52,9 +56,9 @@ ___
 
 ## How to use
 
-1. Download the .zip from the [latest release](https://github.com/CatGamerOP/InstallWindowsWithoutUSB/releases/latest)
-   (or the whole repository: **Code > Download ZIP**). Before extracting it, right-click the .zip >
-   **Properties** > tick **Unblock** > **OK**, then extract it.
+1. Download the .zip with the **Download** button at the top (or from the
+   [latest release](https://github.com/CatGamerOP/InstallWindowsWithoutUSB/releases/latest)). Before extracting it,
+   right-click the .zip > **Properties** > tick **Unblock** > **OK**, then extract it.
 2. Download the Windows ISO you want to install.
 3. Double-click **`Install Windows.bat`** and accept the administrator prompt. (If Windows says
    "Windows protected your PC", the .zip was not unblocked: click **More info > Run anyway**.)
