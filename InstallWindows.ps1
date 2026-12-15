@@ -1590,7 +1590,7 @@ function Expand-IsoWith7Zip($Source) {
     # installed 7-Zip (any version), so both must be here.
     foreach ($file in @($sevenZip, (Join-Path $Script:ScriptDir '7z.dll'))) {
         if (-not (Test-Path -LiteralPath $file)) {
-            throw ('{0} was not found next to this tool. Download the whole repository as a .zip and try again.' -f (Split-Path -Leaf $file))
+            throw ('{0} was not found next to this tool. Extract the whole .zip from the Releases page and try again.' -f (Split-Path -Leaf $file))
         }
     }
     if ((Get-HostArchitecture) -eq 'x86') {

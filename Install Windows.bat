@@ -7,7 +7,7 @@ title Install Windows without USB
 
 if not exist "%~dp0InstallWindows.ps1" (
     echo InstallWindows.ps1 was not found next to this file.
-    echo Download the whole repository as a .zip, extract it, and run this file again.
+    echo Extract the whole .zip from the Releases page, then run this file again.
     pause
     exit /b 1
 )

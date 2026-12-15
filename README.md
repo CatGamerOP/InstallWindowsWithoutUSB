@@ -52,8 +52,9 @@ ___
 
 ## How to use
 
-1. Download this repository as a .zip (**Code > Download ZIP**). Before extracting it, right-click
-   the .zip > **Properties** > tick **Unblock** > **OK**, then extract it.
+1. Download the .zip from the [latest release](https://github.com/CatGamerOP/InstallWindowsWithoutUSB/releases/latest)
+   (or the whole repository: **Code > Download ZIP**). Before extracting it, right-click the .zip >
+   **Properties** > tick **Unblock** > **OK**, then extract it.
 2. Download the Windows ISO you want to install.
 3. Double-click **`Install Windows.bat`** and accept the administrator prompt. (If Windows says
    "Windows protected your PC", the .zip was not unblocked: click **More info > Run anyway**.)
